@@ -13,12 +13,15 @@
     "lib": ["es2020", "dom"],
     "skipLibCheck": true,
     "skipDefaultLibCheck": true,
-    "strict": false,
+    "strict": true,
     "paths": {
       "@enterprise-monorepo/feature-dashboard": [
         "./libs/dashboard/feature-dashboard/src/index.ts"
       ]
-    }
+    },
+    "noImplicitAny": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true
   },
   "exclude": ["node_modules", "tmp"]
 }
