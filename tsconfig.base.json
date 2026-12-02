@@ -17,6 +17,9 @@
     "paths": {
       "@enterprise-monorepo/feature-dashboard": [
         "./libs/dashboard/feature-dashboard/src/index.ts"
+      ],
+      "@enterprise-monorepo/observability": [
+        "./libs/shared/observability/src/index.ts"
       ]
     },
     "noImplicitAny": true,
