@@ -2,7 +2,29 @@
   "name": "@enterprise-monorepo/source",
   "version": "0.0.0",
   "license": "MIT",
-  "scripts": {},
+  "scripts": {
+    "start": "npx nx serve",
+    "build": "npx nx run-many -t build",
+    "build:affected": "npx nx affected -t build",
+    "lint": "npx nx run-many -t lint",
+    "lint:affected": "npx nx affected -t lint",
+    "format:check": "npx nx format:check",
+    "format:write": "npx nx format:write",
+    "test": "npx nx run-many -t test",
+    "test:affected": "npx nx affected -t test",
+    "e2e": "npx nx run-many -t e2e",
+    "e2e:affected": "npx nx affected -t e2e",
+    "graph": "npx nx graph",
+    "graph:affected": "npx nx graph --affected",
+    "check:affected": "npx nx affected -t lint test --base=main",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "*.{ts,html,scss,json,md}": [
+      "prettier --write",
+      "eslint --fix"
+    ]
+  },
   "private": true,
   "dependencies": {
     "@angular-devkit/build-angular": "~22.2.0",
@@ -46,11 +68,13 @@
     "eslint": "^9.8.0",
     "eslint-config-prettier": "^10.0.0",
     "eslint-plugin-playwright": "^1.6.2",
+    "husky": "^9.1.7",
     "jest": "~30.3.0",
     "jest-environment-jsdom": "~30.3.0",
     "jest-preset-angular": "~17.0.0",
     "jest-util": "~30.3.0",
     "jsdom": "^27.1.0",
+    "lint-staged": "^17.6.3",
     "nx": "24.0.4",
     "prettier": "~3.6.2",
     "ts-jest": "^29.4.7",
