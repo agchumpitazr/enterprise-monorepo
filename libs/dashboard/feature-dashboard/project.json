@@ -5,6 +5,6 @@
   "prefix": "lib",
   "projectType": "library",
   "tags": ["scope:dashboard", "type:feature"],
-  "// targets": "to see all targets run: nx show project feature-dashboard --web",
+  "// targets": "to see all targets run: npx nx show project feature-dashboard --web",
   "targets": {}
 }
