@@ -6,5 +6,7 @@
   "projectType": "library",
   "tags": ["scope:shared", "type:util"],
   "// targets": "to see all targets run: nx show project observability --web",
-  "targets": {}
+  "targets": {
+    "typecheck": {}
+  }
 }

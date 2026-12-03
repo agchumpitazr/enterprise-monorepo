@@ -6,5 +6,11 @@
   "projectType": "library",
   "tags": ["scope:dashboard", "type:feature"],
   "// targets": "to see all targets run: npx nx show project feature-dashboard --web",
-  "targets": {}
+  "targets": {
+    "typecheck": {
+      "options": {
+        "command": "npx tsc -p apps/dashboard/tsconfig.app.json --noEmit"
+      }
+    }
+  }
 }
